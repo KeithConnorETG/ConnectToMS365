@@ -1,4 +1,4 @@
-﻿# PowerShell Menu Script - Connect to Exchange Online, Microsoft Teams, Entra (Microsoft Graph), or Quit
+﻿# PowerShell Menu Script thanks - Connect to Exchange Online, Microsoft Teams, Entra (Microsoft Graph), or Quit
 #Install the following Mods
 #    "Install-Module Microsoft.Graph -Scope CurrentUser" first. for Entra use
 #    Install-Module Microsoft.Graph -Scope CurrentUser -Repository PSGallery -Force
